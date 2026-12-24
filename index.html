@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرض أعمالي</title>
+</head>
+<body>
+
+  <header id="home">
+    <h1>مرحبا، أنا [اسمك]</h1>
+    <p>طالب في تطوير الويب</p>
+
+    <!-- 1. شريط التنقل -->
+    <nav>
+      <ul>
+        <li><a href="#home">الصفحة الرئيسية</a></li>
+        <li><a href="#about">نبذة عنا</a></li>
+        <li><a href="#work">العمل</a></li>
+        <li><a href="#resume">السيرة الذاتية</a></li>
+        <li><a href="#contact">الاتصال</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. نبذة عني -->
+    <section id="about">
+      <h2>نبذة عني</h2>
+      <img src="photo.jpg" alt="oussama" width="200">
+      <p>اسمي [اسمك]، أتعلم تطوير الويب في GoMyCode. أحب إنشاء صفحات بسيطة وواضحة، وأسعى لتطوير مهاراتي.</p>
+    </section>
+
+    <!-- 3. العمل -->
+    <section id="work">
+      <h2>العمل</h2>
+      <table border="1" cellpadding="8">
+        <caption>مشاريعي</caption>
+        <thead>
+          <tr>
+            <th scope="col">اسم المشروع</th>
+            <th scope="col">الوصف</th>
+            <th scope="col">الرابط</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>صفحة الوصفات</td>
+            <td>صفحة تعرض وصفة أكل مع المكونات وطريقة التحضير</td>
+            <td><a href="#">عرض المشروع</a></td>
+          </tr>
+          <tr>
+            <td>صفحة تعريفية</td>
+            <td>صفحة تقدم معلومات عني وهواياتي</td>
+            <td><a href="#">عرض المشروع</a></td>
+          </tr>
+          <tr>
+            <td>استمارة تسجيل</td>
+            <td>نموذج تسجيل باستخدام HTML</td>
+            <td><a href="#">عرض المشروع</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 4. السيرة الذاتية -->
+    <section id="resume">
+      <h2>السيرة الذاتية</h2>
+      <p><a href="resume.pdf" download>تنزيل السيرة الذاتية</a></p>
+
+      <h3>أقدم نفسي</h3>
+      <video controls width="320">
+        <source src="intro.mp4" type="video/mp4">
+        متصفحك لا يدعم الفيديو.
+      </video>
+    </section>
+
+    <!-- 5. الاتصال -->
+    <section id="contact">
+      <h2>الاتصال</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="name">الاسم:</label><br>
+          <input type="text" id="name" name="name" required>
+        </p>
+        <p>
+          <label for="email">البريد الإلكتروني:</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="message">الرسالة:</label><br>
+          <textarea id="message" name="message" rows="5" cols="30" required></textarea>
+        </p>
+        <button type="submit">إرسال</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- 6. التذييل -->
+  <footer>
+    <p>&copy; 2026 [اسمك]. جميع الحقوق محفوظة.</p>
+  </footer>
+
+</body>
+</html>
